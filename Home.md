@@ -5,4 +5,6 @@
 
 For the following information please go to linked pages:
 
+* [System setup description](https://github.com/larsommen/winecellar/wiki/System-setup-description)
+
 * [Crontab contence](https://github.com/larsommen/winecellar/wiki/Crontab-contence)
