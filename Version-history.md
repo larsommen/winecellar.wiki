@@ -1,6 +1,6 @@
 Version history: 
 * ver. 0.5  - works as described in [System functionality](https://github.com/larsommen/winecellar/wiki/System-functionality) - look at system-setup-description for further detail.
-* **ver. 0.5.1 (current) - project rename from vinecellar to winecellar.**
+* **ver. 0.5.1 (current) - project rename from vinecellar to winecellar. Bug in paths corrected**
 * ver. 0.5.2 - move project to a Raspberry Pi zero w
 * ver. 0.6 (future) - add highest and lowest values of temperature and humidity for last 24 hours to morningmail.
 * ver. 0.7 (future) - send weekly log-files to sys-admin
