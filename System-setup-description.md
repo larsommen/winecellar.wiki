@@ -22,6 +22,6 @@ sudo apt-get install mailutils
 
 edit /etc/ssmtp/ssmtp (contains username, password and server-adress for mail) - a sample file will be included shortly  
 
-wire the bme280 sensor as described here: [https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-sensor-in-python/](https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-sensor-in-python/) or look at:![image of wiering](         winecellar/img/wire-diagram.png       )
+wire the bme280 sensor as described here: [https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-sensor-in-python/](https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-sensor-in-python/) or look at:![image of wiering](https://raw.githubusercontent.com/larsommen/winecellar/master/img/wire-diagram.png)
 
 A great many thanks to Matt Hawkins for the wirering description and the bme280.py (which I edited sligtly to be used ad a module)
