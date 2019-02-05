@@ -1,4 +1,4 @@
-# Welcome to the vinecellar wiki!
+# Welcome to the winecellar wiki!
 
 
 For the following information please go to linked pages:
