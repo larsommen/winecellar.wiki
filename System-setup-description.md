@@ -17,11 +17,11 @@ After normal setup (ssh/upgrade/language/wifi)
   - setup wifi-connection i raspi-config
 
 Enable i2c in raspi-config 
- - sudo apt-get install i2c-tools
+ - sudo apt-get install i2c-tools -y
 
-sudo apt-get install ssmtp
+sudo apt-get install ssmtp -y
 
-sudo apt-get install mailutils
+sudo apt-get install mailutils -y
 
 Edit /etc/ssmtp/ssmtp (contains username, password and server-adress for mail) - a sample file will be included shortly  
 
