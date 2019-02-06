@@ -1,6 +1,6 @@
-`58 6 * * * python /home/pi/vinecellar/statusmail.py`\
-`58 3 * * * python /home/pi/vinecellar/morningmail.py`\
-`*/20 * * * * python /home/pi/vinecellar/test.py`\
+`58 6 * * * python /home/pi/winecellar/statusmail.py`\
+`58 3 * * * python /home/pi/winecellar/morningmail.py`\
+`*/20 * * * * python /home/pi/winecellar/test.py`\
 `#`
 
 
