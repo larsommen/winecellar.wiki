@@ -19,6 +19,7 @@ After normal setup (ssh/upgrade/language/wifi)
 Enable i2c in raspi-config 
  - sudo apt-get install i2c-tools -y
  - sudo apt install python-smbus -y
+
 (the latter only needed if you installed a minimum Raspian image)
 
 sudo apt-get install ssmtp -y
