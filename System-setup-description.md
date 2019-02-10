@@ -25,6 +25,8 @@ sudo apt-get install ssmtp -y
 
 sudo apt-get install mailutils -y
 
+pip install matplotlib
+
 Edit /etc/ssmtp/ssmtp (contains username, password and server-adress for mail) - a sample file will be included shortly  
 
 Wire the bme280 sensor as described here: 
