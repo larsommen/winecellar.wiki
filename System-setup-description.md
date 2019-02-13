@@ -30,10 +30,6 @@ apt-get install python-pip
 
 pip install matplotlib
 
-sudo apt-get install libjpeg-dev
-
-sudo pip install Pillow
-
 Edit /etc/ssmtp/ssmtp (contains username, password and server-adress for mail) - a sample file will be included shortly  
 
 Wire the bme280 sensor as described here: 
