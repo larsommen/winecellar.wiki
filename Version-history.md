@@ -6,5 +6,5 @@ Version history:
 * ver. 0.7 - send weekly log-files to sys-admin
 * ver. 0.8 - add graphical display of last 24-hour development (temperature and humidity)
 * **ver. 0.9 (current) - edit mail look - adding further logging for sys-admin**
-* ver. 1.0 (future) - testing and bug-fixing - possible integration with home-kit will not be part of this project
+* ver. 1.0 (future) - testing and bug-fixing - hardware testing - possible integration with home-kit will not be part of this project
 (multiple projects for integration exists and can be implemented on their own)
