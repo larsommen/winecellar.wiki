@@ -5,8 +5,8 @@ For the following information please go to linked pages:
 
 * [System Functionallity](https://github.com/larsommen/winecellar/wiki/System-functionality)
 
-* [System setup description](https://github.com/larsommen/winecellar/wiki/System-setup-description)
+* [System Setup Description](https://github.com/larsommen/winecellar/wiki/System-setup-description)
 
-* [Crontab contence](https://github.com/larsommen/winecellar/wiki/Crontab-contence)
+* [Crontab Contence](https://github.com/larsommen/winecellar/wiki/Crontab-contence)
 
-* [Version history](https://github.com/larsommen/winecellar/wiki/Version-history)
+* [Version History](https://github.com/larsommen/winecellar/wiki/Version-history)
