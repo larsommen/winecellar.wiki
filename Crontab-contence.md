@@ -2,7 +2,7 @@
 `55 3 * * * python /home/pi/winecellar/plotTodaysData.py` \
 `58 3 * * * python /home/pi/winecellar/morningmail.py`\
 `*/20 * * * * python /home/pi/winecellar/test.py`\
-`59 23 * * 6 python /home/pi/winecellar/sendweeklylog.py`
+`59 23 * * 6 python /home/pi/winecellar/sendweeklylog.py`\
 `#`
 
 
