@@ -26,9 +26,9 @@ sudo apt-get install ssmtp -y
 
 sudo apt-get install mailutils -y
 
-apt-get install python-pip
+sudo apt-get install python-pip
 
-pip install matplotlib
+sudo pip install matplotlib
 
 Edit /etc/ssmtp/ssmtp (contains username, password and server-adress for mail) - a sample file will be included shortly  
 
