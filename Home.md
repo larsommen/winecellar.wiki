@@ -10,3 +10,6 @@ For the following information please go to linked pages:
 * [Crontab Contence](https://github.com/larsommen/winecellar/wiki/Crontab-contence)
 
 * [Version History](https://github.com/larsommen/winecellar/wiki/Version-history)
+
+* [Content of config.txt] (https://github.com/larsommen/winecellar/wiki/config.txt-content)
+  Should be placed above the winecellar-folder
