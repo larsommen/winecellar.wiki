@@ -12,5 +12,4 @@ For the following information please go to linked pages:
 * [Version History](https://github.com/larsommen/winecellar/wiki/Version-history)
 
 * [Content of config.txt](https://github.com/larsommen/winecellar/wiki/config.txt-content)
-
-* [Content of config.txt](https://github.com/larsommen/winecellar/wiki/config.txt-content)
+  Should be placed in the folder above the winecellar folder
